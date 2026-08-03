@@ -1,0 +1,11 @@
+Coloque nesta pasta o arquivo MP3 do casal com o nome:
+
+nossa-musica.mp3
+
+Depois, abra o arquivo script.js e altere:
+
+const MUSIC_FILE = "";
+
+para:
+
+const MUSIC_FILE = "assets/audio/nossa-musica.mp3";

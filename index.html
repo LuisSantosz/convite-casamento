@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0e0d" />
+    <meta
+      name="description"
+      content="Convite de casamento de Weverton e Sabrina — 06 de junho de 2027, às 16h30."
+    />
+    <title>Weverton &amp; Sabrina | Nosso casamento</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header class="hero" id="inicio">
+        <div class="hero-photo" aria-hidden="true"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <nav class="nav" aria-label="Navegação principal">
+          <a class="monogram" href="#inicio" aria-label="Weverton e Sabrina — início">
+            W <span>◆</span> S
+          </a>
+          <div class="nav-links">
+            <a href="#historia">Nossa história</a>
+            <a href="#detalhes">Detalhes</a>
+            <a href="#galeria">Galeria</a>
+          </div>
+          <a class="nav-rsvp" href="#confirmar">RSVP</a>
+        </nav>
+
+        <div class="hero-content">
+          <p class="eyebrow">Nosso casamento</p>
+          <h1>Weverton <i>&amp;</i><br />Sabrina</h1>
+          <p class="hero-date">06 de junho de 2027</p>
+          <p class="hero-place">Chácara Company Brother · Estrada Maria Cristina, 653</p>
+          <div class="ornament" aria-hidden="true"><span></span></div>
+          <p class="hero-invite">Esperamos você para celebrar conosco.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#confirmar">Confirmar presença</a>
+            <button class="music-button" id="music-button" type="button" aria-pressed="false">
+              <span class="music-icon" aria-hidden="true"><b></b><b></b><b></b></span>
+              <span class="music-label">Ouvir nossa música</span>
+            </button>
+          </div>
+        </div>
+
+        <a class="scroll-hint" href="#historia">
+          <span aria-hidden="true">↓</span> Descubra nossa história
+        </a>
+      </header>
+
+      <section class="story section" id="historia">
+        <div class="section-kicker"><span>01</span> Nossa história</div>
+        <div class="story-grid">
+          <div class="story-copy reveal">
+            <p class="eyebrow">Do encontro ao para sempre</p>
+            <h2>O amor mora<br />nos detalhes.</h2>
+            <p class="lead">
+              Entre conversas demoradas, planos compartilhados e tantos pores do sol,
+              descobrimos que o nosso lugar preferido é sempre um ao lado do outro.
+            </p>
+            <p>
+              Agora, queremos dividir com as pessoas que amamos o início do capítulo
+              mais bonito da nossa história. Sua presença tornará este momento ainda
+              mais especial.
+            </p>
+          </div>
+          <blockquote class="reveal">
+            <span aria-hidden="true">“</span>
+            O melhor destino é aquele que escolhemos construir juntos.
+            <cite>Weverton &amp; Sabrina</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="galeria" aria-label="Galeria de momentos">
+        <div class="gallery" id="gallery" aria-roledescription="carrossel" aria-label="Momentos do casal">
+          <figure class="gallery-slide is-active" aria-hidden="false">
+            <img
+              src="assets/images/hero-anoitecer.webp"
+              alt="Casal contemplando o anoitecer em uma paisagem romântica"
+            />
+            <div class="gallery-shade" aria-hidden="true"></div>
+            <figcaption><span>Onde tudo ganha sentido</span>A beleza de caminhar lado a lado.</figcaption>
+          </figure>
+          <figure class="gallery-slide" aria-hidden="true">
+            <img
+              src="assets/images/galeria-jardim.webp"
+              alt="Casal caminhando em um jardim iluminado ao anoitecer"
+            />
+            <div class="gallery-shade" aria-hidden="true"></div>
+            <figcaption><span>Nosso caminho</span>Cada passo nos trouxe até este dia.</figcaption>
+          </figure>
+          <figure class="gallery-slide" aria-hidden="true">
+            <img
+              src="assets/images/galeria-mesa.webp"
+              alt="Mesa de casamento elegante iluminada por velas"
+            />
+            <div class="gallery-shade" aria-hidden="true"></div>
+            <figcaption><span>Uma noite para lembrar</span>Tudo está sendo preparado com carinho.</figcaption>
+          </figure>
+
+          <button class="gallery-arrow prev" type="button" aria-label="Foto anterior">←</button>
+          <button class="gallery-arrow next" type="button" aria-label="Próxima foto">→</button>
+          <div class="gallery-dots" role="group" aria-label="Selecionar foto">
+            <button class="is-active" type="button" aria-label="Ir para foto 1" aria-current="true"></button>
+            <button type="button" aria-label="Ir para foto 2"></button>
+            <button type="button" aria-label="Ir para foto 3"></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="countdown-section section" aria-labelledby="countdown-title">
+        <p class="eyebrow">Contagem regressiva</p>
+        <h2 id="countdown-title">Para o nosso sim</h2>
+        <div class="countdown" aria-live="polite">
+          <div class="countdown-item"><strong id="days">0</strong><span>dias</span></div>
+          <div class="countdown-item"><strong id="hours">00</strong><span>horas</span></div>
+          <div class="countdown-item"><strong id="minutes">00</strong><span>minutos</span></div>
+          <div class="countdown-item"><strong id="seconds">00</strong><span>segundos</span></div>
+        </div>
+      </section>
+
+      <section class="details section" id="detalhes">
+        <div class="section-kicker"><span>02</span> Onde e quando</div>
+        <div class="details-heading reveal">
+          <div>
+            <p class="eyebrow">O grande dia</p>
+            <h2>Detalhes da celebração</h2>
+          </div>
+          <p>Prepare o coração para uma tarde inesquecível e uma noite iluminada sob as estrelas.</p>
+        </div>
+
+        <div class="details-cards reveal">
+          <article>
+            <span class="detail-icon" aria-hidden="true">◇</span>
+            <p class="eyebrow">Data e horário</p>
+            <h3>06 de junho<br />às 16h30</h3>
+            <p>Pedimos que chegue com 30 minutos de antecedência.</p>
+          </article>
+          <article>
+            <span class="detail-icon" aria-hidden="true">⌖</span>
+            <p class="eyebrow">Local</p>
+            <h3>Chácara<br />Company Brother</h3>
+            <p>Estrada Maria Cristina, 653<br />Cerimônia e recepção no mesmo local.</p>
+          </article>
+          <article>
+            <span class="detail-icon" aria-hidden="true">✦</span>
+            <p class="eyebrow">Traje</p>
+            <h3>Social<br />completo</h3>
+            <p>Elegante e confortável para celebrar até a noite.</p>
+          </article>
+        </div>
+
+        <div class="map-panel reveal">
+          <div class="map-art" aria-hidden="true">
+            <span class="map-line one"></span>
+            <span class="map-line two"></span>
+            <span class="map-line three"></span>
+            <span class="map-pin">◆</span>
+          </div>
+          <div class="map-copy">
+            <p class="eyebrow">Como chegar</p>
+            <h3>Seu caminho até nós</h3>
+            <p>
+              Chácara Company Brother<br />
+              Estrada Maria Cristina, 653
+            </p>
+            <a
+              class="button button-outline"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Ch%C3%A1cara%20Company%20Brother%2C%20Estrada%20Maria%20Cristina%2C%20653"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Abrir no Google Maps <span>↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="rsvp-section" id="confirmar">
+        <div class="rsvp-intro reveal">
+          <p class="eyebrow">RSVP</p>
+          <h2>Você faz parte<br />desta história.</h2>
+          <p>Confirme sua presença até 06 de maio de 2027. Será uma alegria ter você conosco.</p>
+          <div class="rsvp-deadline">
+            <span>Confirmar até</span>
+            <strong>06 · 05 · 2027</strong>
+          </div>
+        </div>
+
+        <form class="rsvp-form reveal" id="rsvp-form">
+          <div class="field full">
+            <label for="name">Nome completo</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Como está no convite" required maxlength="120" />
+          </div>
+          <div class="field full">
+            <fieldset>
+              <legend>Você poderá comparecer?</legend>
+              <div class="radio-grid">
+                <label><input type="radio" name="attendance" value="sim" required /><span>Sim, estarei presente</span></label>
+                <label><input type="radio" name="attendance" value="nao" required /><span>Não poderei comparecer</span></label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="field">
+            <label for="phone">WhatsApp</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(11) 99999-9999" required maxlength="30" />
+          </div>
+          <div class="field">
+            <label for="companions">Acompanhantes</label>
+            <select id="companions" name="companions">
+              <option value="0">Nenhum</option>
+              <option value="1">1 acompanhante</option>
+              <option value="2">2 acompanhantes</option>
+              <option value="3">3 acompanhantes</option>
+              <option value="4">4 acompanhantes</option>
+              <option value="5">5 acompanhantes</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="message">Mensagem aos noivos <span>(opcional)</span></label>
+            <textarea id="message" name="message" rows="3" placeholder="Deixe seu carinho aqui" maxlength="500"></textarea>
+          </div>
+          <button class="button button-primary submit-button" type="submit">Enviar confirmação</button>
+          <p class="form-status" id="form-status" role="status" hidden></p>
+          <p class="privacy-note">Seus dados serão usados apenas para organizar a celebração.</p>
+        </form>
+      </section>
+
+      <footer>
+        <p>Com amor,</p>
+        <strong>Weverton <i>&amp;</i> Sabrina</strong>
+        <span>06 · 06 · 2027</span>
+      </footer>
+    </main>
+  </body>
+</html>
